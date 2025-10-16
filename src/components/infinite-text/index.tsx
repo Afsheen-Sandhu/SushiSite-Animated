@@ -1,7 +1,7 @@
 'use client';
 import { useScroll } from 'framer-motion';
 import { useRef } from 'react';
-import { Cards } from './cards';
+import { CardSlide } from './CardSlide';
 
 export default function Home() {
   const container = useRef<HTMLDivElement>(null);
@@ -40,9 +40,9 @@ export default function Home() {
       </h2>
 
       <div ref={container}>
-        <Cards data={slidesData[0]} direction="left" left="-30%" progress={scrollYProgress} />
-        <Cards data={slidesData[1]} direction="right" left="-25%" progress={scrollYProgress} />
-        <Cards data={slidesData[2]} direction="left" left="-75%" progress={scrollYProgress} />
+        <CardSlide data={slidesData[0]} direction="left" left="-30%" progress={scrollYProgress} />
+        <CardSlide data={slidesData[1]} direction="right" left="-25%" progress={scrollYProgress} />
+        <CardSlide data={slidesData[2]} direction="left" left="-75%" progress={scrollYProgress} />
       </div>
 
       <div className="h-[100vh]" />
